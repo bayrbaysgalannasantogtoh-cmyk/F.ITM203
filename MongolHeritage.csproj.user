@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UdirdlagaSambar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Terguulegchid.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ZuirUg.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Onisogo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="KartSambar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
